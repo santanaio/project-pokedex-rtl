@@ -1,81 +1,48 @@
-# Projeto Pokédex RTL (React Testing Library)
+<p align="center">
+  <img src="https://cdn.simpleicons.org/testinglibrary/8B5CF6" width="96" alt="Pokédex RTL">
+</p>
 
-Este é um projeto no qual fui responsável pelo desenvolvimento dos testes em RTL (React Testing Library) na pasta `/tests`. O RTL é uma biblioteca de testes para React que permite realizar testes de componentes de forma simples e eficiente.
+<h1 align="center">Pokédex RTL</h1>
 
-## Bibliotecas e Frameworks Utilizados
-```json
-"dependencies": {
-    "@testing-library/jest-dom": "^5.16.5",
-    "@testing-library/react": "^13.3.0",
-    "@testing-library/user-event": "^13.5.0",
-    "prop-types": "^15.8.1",
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0",
-    "react-router-dom": "^5.3.3",
-    "react-scripts": "^5.0.1"
-  }
+<p align="center">
+
+![linguagem](https://img.shields.io/badge/linguagem-JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![stack](https://img.shields.io/badge/stack-React-087EA4?logo=react&logoColor=white)
+![stack](https://img.shields.io/badge/stack-Jest-C21325?logo=jest&logoColor=white)
+![status](https://img.shields.io/badge/status-concluído-2EA44F)
+
+</p>
+
+> Testes com React Testing Library para uma Pokédex feita em React.
+
+> [!NOTE]
+> Projeto desenvolvido durante o curso de Desenvolvimento Web da [Trybe](https://www.betrybe.com/). Veja todos os projetos do curso em [trybe-learning](https://github.com/antonioclp/trybe-learning).
+
+## Requisitos
+
+- Node.js 16 (o `package.json` exige essa versão; use o [nvm](https://github.com/nvm-sh/nvm) com o `.nvmrc` do projeto)
+- npm
+
+## Como executar
+
+```bash
+git clone https://github.com/antonioclp/project-pokedex-rtl.git
+cd project-pokedex-rtl
+nvm install 16
+nvm use 16
+npm install
+npm start
 ```
 
-## Scripts
+## Testes
 
-O projeto possui os seguintes scripts:
-
-- **start**: Inicia o aplicativo em ambiente de desenvolvimento.
-- **build**: Realiza o build do aplicativo para produção.
-- **test**: Executa os testes utilizando o Jest.
-- **test-coverage**: Executa os testes e gera um relatório de cobertura de código.
-- **eject**: Remove a dependência do react-scripts e permite configurar o projeto manualmente.
-- **lint:styles**: Executa a verificação de linting nos arquivos CSS utilizando o Stylelint.
-- **lint**: Executa a verificação de linting nos arquivos JavaScript e JSX utilizando o ESLint.
-
-```json
-"scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
-    "test-coverage": "react-scripts test --coverage --watchAll=false",
-    "eject": "react-scripts eject",
-    "lint:styles": "npx stylelint '**/*.css'",
-    "lint": "eslint --no-inline-config --no-error-on-unmatched-pattern -c .eslintrc.json . --ext .js, .jsx"
-  }
+```bash
+npm test
+npm run test-coverage
 ```
 
-## Configuração do ESLint
+## Autoria
 
-O projeto utiliza a configuração "react-app" do ESLint, que é uma configuração padrão recomendada para projetos React.
+Desenvolvido por **Antonio Santana**.
 
-## Browserslist
-
-O projeto possui a seguinte configuração do Browserslist:
-```json
-"browserslist": {
-    "production": [
-      ">0.2%",
-      "not dead",
-      "not op_mini all"
-    ],
-    "development": [
-      "last 1 chrome version",
-      "last 1 firefox version",
-      "last 1 safari version"
-    ]
-  },
-```
-
-## Configuração do Jest
-
-O Jest foi configurado para coletar a cobertura de código de todos os arquivos com extensões .js e .jsx, excluindo os arquivos src/index.js e src/serviceWorker.js.
-
-## Dependências de Desenvolvimento
-
-Além das dependências mencionadas acima, o projeto possui as seguintes dependências de desenvolvimento:
-
-```json
-"devDependencies": {
-    "@stryker-mutator/core": "^6.1.2",
-    "@stryker-mutator/jest-runner": "^6.1.2",
-    "eslint-config-trybe-frontend": "1.3.0"
-  }
-```
-
-Essas dependências são utilizadas para executar testes de mutação utilizando o Stryker Mutator, bem como para configurar as regras de linting específicas da Trybe.
+[LinkedIn](https://www.linkedin.com/in/antoniosgn/) · [GitHub](https://github.com/antonioclp)
